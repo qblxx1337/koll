@@ -1,0 +1,40 @@
+.parent {
+	display: flex;
+	flex-wrap: wrap;
+	width: 95%;
+	margin: 50px auto;
+}
+.child {
+	box-sizing: border-box;
+	height: 100px;
+	padding: 20px;
+	margin-bottom: 1.5%;
+	border: 1px solid green;
+}
+
+@media (max-width: 700px) {
+    .child {
+        width: calc(100% / 2 - 0.75% * 1 / 2);
+    }
+    .child:not(:nth-child(2n)) {
+        margin-right: 0.75%;
+    }
+}	
+
+@media (min-width: 700px) and (max-width: 1000px) {
+    .child {
+        width: calc(100% / 4 - 0.75% * 3 / 4);
+    }
+    .child:not(:nth-child(4n)) {
+        margin-right: 0.75%;
+    }
+}
+
+@media (min-width: 1000px) {
+    .child {
+        width: calc(100% / 8 - 0.75% * 7 / 8);
+    }
+    .child:not(:nth-child(8n)) {
+        margin-right: 0.75%;
+    }
+}
