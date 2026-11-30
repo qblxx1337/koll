@@ -1,0 +1,32 @@
+.parent {
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+}
+
+.child {
+    border: 1px solid green;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 500px) {
+    .parent {
+        flex-direction: column;
+    }
+    .child {
+        margin-bottom: 10px;
+    }
+}
+
+@media (min-width: 500px) {
+    .parent {
+        justify-content: space-between;
+    }
+    .child:first-child {
+        width: 69.5%;
+    }
+    .child:last-child {
+        width: 29.5%;
+    }
+}
