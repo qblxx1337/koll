@@ -1,0 +1,95 @@
+#parent {
+	display: grid;
+	grid-template: 1fr 1fr / 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 200px;
+}
+
+.elem {
+    padding: 10px;
+	border: 1px solid #696989;
+}
+
+#elem1 {
+    display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+}
+
+#elem1 > .elem {
+    grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent2 {
+	display: grid;
+	grid-template: 1fr 1fr / 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 200px;
+}
+
+#elem2 {
+    display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 5px;
+	border: 2px solid #696989;
+}
+
+#elem2 > .elem {
+    grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent3 {
+    margin-top: 40px;
+    display: grid;
+    grid-template: 1fr 1fr / 1fr 1fr;
+    grid-gap: 5px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 300px;
+}
+
+#parent3 > .elem {
+    padding: 6px;
+    box-sizing: border-box;
+    border: 1px solid #696989;
+}
+#elem3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 5px;
+}
+
+#elem3 > .elem {
+    padding: 6px;
+    box-sizing: border-box;
+    border: 1px solid #696989;
+}
+
+#elem4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 5px;
+}
+
+#elem4 > .elem {
+    padding: 6px;
+    box-sizing: border-box;
+    border: 1px solid #696989;
+}
