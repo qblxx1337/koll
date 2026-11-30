@@ -1,0 +1,13 @@
+.parent {
+	display: flex;
+	flex-wrap: wrap;
+	width: 95%;
+	margin: 50px auto;
+}
+.child {
+	box-sizing: border-box;
+	height: 100px;
+	padding: 20px;
+	border: 1px solid green;
+}
+
