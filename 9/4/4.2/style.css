@@ -4,6 +4,7 @@
 	width: 95%;
 	margin: 50px auto;
 }
+
 .child {
 	box-sizing: border-box;
 	height: 100px;
@@ -13,28 +14,31 @@
 }
 
 @media (max-width: 700px) {
-    .child {
-        width: calc(100% / 2 - 20px * 1 / 2);
-    }
-    .child:not(:nth-child(2n)) {
-        margin-right: 20px;
-    }
-}	
+	.child {
+		width: calc(100% / 2 - 20px * 1 / 2);
+	}
+
+	.child:not(:nth-child(2n)) {
+		margin-right: 20px;
+	}
+}
 
 @media (min-width: 700px) and (max-width: 1000px) {
-    .child {
-        width: calc(100% / 4 - 20px * 3 / 4);
-    }
-    .child:not(:nth-child(4n)) {
-        margin-right: 20px;
-    }
+	.child {
+		width: calc(100% / 4 - 20px * 3 / 4);
+	}
+
+	.child:not(:nth-child(4n)) {
+		margin-right: 20px;
+	}
 }
 
 @media (min-width: 1000px) {
-    .child {
-        width: calc(100% / 8 - 20px * 7 / 8);
-    }
-    .child:not(:nth-child(8n)) {
-        margin-right: 20px;
-    }
+	.child {
+		width: calc(100% / 8 - 20px * 7 / 8);
+	}
+
+	.child:not(:nth-child(8n)) {
+		margin-right: 20px;
+	}
 }
