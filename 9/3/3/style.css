@@ -10,3 +10,18 @@
 	padding: 20px;
 	border: 1px solid green;
 }
+@media (max-width: 400px) {
+	.child {
+		width: 100%;
+	}
+}
+@media (min-width: 400px) and (max-width: 1000px) {
+	.child {
+		width: calc(100% / 3);
+	}
+}
+@media (min-width: 1000px) {
+	.child {
+		width: calc(100% / 6);
+	}
+}
