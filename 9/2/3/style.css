@@ -1,0 +1,36 @@
+.parent {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 20px auto;
+}
+
+.child {
+    border: 1px solid green;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 500px) {
+    .parent {
+        flex-wrap: wrap;
+    }
+    .child:first-child {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .child:nth-child(2),
+    .child:last-child {
+        width: 49.5%;
+    }
+}
+
+@media (min-width: 500px) {
+    .child:first-child {
+        width: 59.5%;
+    }
+    .child:nth-child(2),
+    .child:last-child {
+        width: 19.5%;
+    }
+}
